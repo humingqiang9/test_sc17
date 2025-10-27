@@ -1,1 +1,46 @@
-Nothing should be ignored in this case, as only a JavaScript source file (`fib_235813.js`) was added without any build artifacts, dependencies, or temporary files.
+```bash
+# PowerShell/Windows specific
+*.ps1xml
+*.psc1
+*.psd1
+*.psm1
+*.pssc
+*.psrc
+*.clixml
+*.syn
+*.msh
+*.msh1
+*.msh2
+*.mshxml
+*.msh1xml
+*.msh2xml
+
+# Logs and temp files
+*.log
+*.tmp
+*.temp
+*.cache
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS generated files
+.DS_Store
+Thumbs.db
+ehthumbs.db
+Icon?
+```
+
+Wait, let me reconsider. The added files are just PowerShell scripts (.ps1) and a shell script (.sh), which are source code files. No build artifacts, dependencies, or temporary files are present in the changes. Following rule #6, if the changes contain only source/config files and no build artifacts, dependencies, or temp files, I should output nothing.
+
+```bash
+
+```
