@@ -1,4 +1,43 @@
 ```
-# Protocol buffer files
-*.proto
+# Compiled and build artifacts
+*.pyc
+__pycache__/
+*.o
+*.obj
+*.exe
+*.dll
+*.so
+*.a
+*.out
+*.nims
+nimcache/
+
+# Dependencies
+.venv/
+venv/
+node_modules/
+.nimble/
+nimble-cache/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+*.swo
+
+# Environment
+.env
+.env.local
+.env.*
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Build directories
+dist/
+build/
+target/
 ```
