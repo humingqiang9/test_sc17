@@ -1,4 +1,4 @@
 ```
-# JSON response files
-*.json
+# XML files that appear to be temporary/config
+*xml
 ```
