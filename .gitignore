@@ -1,18 +1,24 @@
-```yaml
-# Configuration files
-*.yml
-*.yaml
+```
+# Compiled and build artifacts
+*.o
+*.obj
+*.out
 
-# Ansible specific
-*.retry
+# Dependencies
+__pycache__/
+*.pyc
+*.pyo
+
+# Logs and temp files
 *.log
-
-# Backup and temp files
 *.tmp
-*.bak
 *.swp
 
-# Environment files
+# Editors
+.vscode/
+.idea/
+
+# Environment
 .env
 .env.local
 *.env.*
