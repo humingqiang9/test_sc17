@@ -1,4 +1,27 @@
 ```
-# CI/CD
-.github/
+# Temporary and backup files
+*.tmp
+*.bak
+*.backup
+*~
+.#*
+.#
+*.swp
+*.swo
+
+# Environment files
+.env
+.env.local
+*.env.*
+
+# Logs
+*.log
+
+# Backup scripts (if they follow common patterns)
+*backup*.sh
+backup_*
+*_backup*
+
+# Original rules preserved
+*.log
 ```
