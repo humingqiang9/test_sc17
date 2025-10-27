@@ -1,25 +1,11 @@
 ```
-# Compiled and build artifacts
-*.o
-*.obj
-*.out
-
-# Dependencies
-__pycache__/
-*.pyc
-*.pyo
-
-# Logs and temp files
-*.log
+# Temporary files
 *.tmp
-*.swp
+tmp.*
 
-# Editors
-.vscode/
-.idea/
+# JSON files that might be temporary
+tmp.*.json
 
-# Environment
-.env
-.env.local
-*.env.*
+# Logs
+*.log
 ```
