@@ -4,24 +4,17 @@
 __pycache__/
 *.o
 *.obj
-dist/
-build/
 *.out
 
 # Dependencies
 .venv/
 venv/
 node_modules/
-target/
-.gradle/
-.mypy_cache/
-.pytest_cache/
 
 # Logs and temp files
 *.log
 *.tmp
 *.swp
-*.swo
 
 # Environment
 .env
@@ -40,6 +33,12 @@ Thumbs.db
 coverage/
 htmlcov/
 .coverage
+
+# Python specific
+*.pyo
+*.pyd
+.Python
+*.so
 
 # Compressed files
 *.zip
