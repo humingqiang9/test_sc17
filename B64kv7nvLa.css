@@ -1,0 +1,39 @@
+/* 旋转动画CSS代码 */
+.spinner {
+  width: 100px;
+  height: 100px;
+  border: 5px solid #f3f3f3;
+  border-top: 5px solid #3498db;
+  border-radius: 50%;
+  animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+  0% { transform: rotate(0deg); }
+  100% { transform: rotate(360deg); }
+}
+
+/* 另一个旋转动画示例 - 立方体旋转 */
+.cube {
+  width: 100px;
+  height: 100px;
+  position: relative;
+  transform-style: preserve-3d;
+  animation: rotateCube 3s infinite linear;
+}
+
+@keyframes rotateCube {
+  0% { transform: rotateX(0deg) rotateY(0deg); }
+  100% { transform: rotateX(360deg) rotateY(360deg); }
+}
+
+/* 旋转文字效果 */
+.rotate-text {
+  display: inline-block;
+  animation: textSpin 2s linear infinite;
+}
+
+@keyframes textSpin {
+  0% { transform: rotate(0deg); }
+  100% { transform: rotate(360deg); }
+}
