@@ -1,1 +1,1 @@
-Nothing needs to be added to .gitignore for this change list, as it only contains a source file (LoginForm.vue) without any build artifacts, dependencies, or temporary files.
+Nothing to output - the change list contains only a source code file (.lua) which should not be ignored.
