@@ -1,4 +1,1 @@
-```
-# Compiled and build artifacts
-*.cr
-```
+Nothing to ignore - the change list contains only a source code file (.cpp) without any build artifacts, dependencies, or temporary files.
