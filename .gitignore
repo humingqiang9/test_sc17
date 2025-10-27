@@ -1,1 +1,5 @@
-Nothing should be ignored based on the provided file changes. The only added file is `quadratic_solver_42.jl` which is a source code file and should not be ignored.
+(person.rb is a source file, so no .gitignore content is needed)
+
+```ruby
+
+```
