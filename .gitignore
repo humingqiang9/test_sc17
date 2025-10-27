@@ -1,4 +1,14 @@
 ```
-# JSON response files
-*.json
+# Compiled and build artifacts
+*.o
+*.obj
+*.out
+
+# Logs and temp files
+*.log
+*.tmp
+
+# Executables
+max_finder
+max_result_*.txt
 ```
