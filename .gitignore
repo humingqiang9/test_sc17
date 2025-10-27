@@ -1,1 +1,18 @@
-Nothing should be ignored based on the provided file changes. The only added file is `quadratic_solver_42.jl` which is a source code file and should not be ignored.
+```
+# Compiled and build artifacts
+*.php~
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Editors
+.vscode/
+.idea/
+```
