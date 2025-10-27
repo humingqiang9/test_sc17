@@ -1,0 +1,34 @@
+/* Rotation animation CSS */
+@keyframes rotate {
+  0% {
+    transform: rotate(0deg);
+  }
+  100% {
+    transform: rotate(360deg);
+  }
+}
+
+/* Apply the rotation animation to an element */
+.rotating-element {
+  animation: rotate 2s linear infinite;
+}
+
+/* Alternative: faster rotation (1 second per full rotation) */
+.fast-rotate {
+  animation: rotate 1s linear infinite;
+}
+
+/* Alternative: slower rotation (4 seconds per full rotation) */
+.slow-rotate {
+  animation: rotate 4s linear infinite;
+}
+
+/* Rotate with different easing */
+.rotate-ease-in-out {
+  animation: rotate 2s ease-in-out infinite;
+}
+
+/* Rotate with alternate direction (back and forth) */
+.rotate-alternate {
+  animation: rotate 2s linear infinite alternate;
+}
