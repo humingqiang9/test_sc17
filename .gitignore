@@ -1,3 +1,4 @@
 ```
-*.tex
+# Thrift generated files
+*.thrift
 ```
