@@ -1,1 +1,21 @@
-(useCounter.jsx is a source file, no build artifacts, dependencies, or temp files in the changes - output nothing)
+```
+# Compiled and build artifacts
+*.beam
+*.o
+*.obj
+ebin/
+_build/
+# Dependencies
+deps/
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+# Editors
+.vscode/
+.idea/
+# Environment
+.env
+.env.local
+*.env.*
+```
