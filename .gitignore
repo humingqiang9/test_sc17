@@ -1,11 +1,1 @@
-```
-# Temporary files
-*.tmp
-tmp.*
-
-# JSON files that might be temporary
-tmp.*.json
-
-# Logs
-*.log
-```
+Nothing should be ignored in this case, as the only change is adding a README file, which is a source/config file. The output should be empty.
