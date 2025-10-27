@@ -1,1 +1,22 @@
-Nothing to ignore - the change list contains only a source code file (.pl - Perl file) and no build artifacts, dependencies, or temporary files.
+```
+# Compiled and build artifacts
+*.pl~
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Editors
+.vscode/
+.idea/
+
+# Backup files
+*~
+\#*\#
+```
