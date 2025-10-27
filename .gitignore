@@ -1,57 +1,30 @@
 ```
-# Compiled and build artifacts
-*.pyc
-__pycache__/
-*.o
-*.obj
-*.out
-*.cmi
-*.cmo
-*.cmx
-*.cma
-*.cmxa
-*.annot
-*.spot
-*.spit
-*.cmt
-*.cmti
-*.exe
-*.dll
-*.so
-*.a
-
-# Dependencies
-.opam/
-.dune/
-_build/
-_dist/
-*.install
-
-# Logs and temp files
-*.log
+# Temporary files
 *.tmp
 *.swp
+*.swo
 
-# Environment
+# Logs
+*.log
+
+# Environment files
 .env
 .env.local
 *.env.*
 
-# Editors
+# Editors/IDE
 .vscode/
 .idea/
-*.swp
-*.swo
 
-# Distribution and build artifacts
-dist/
-build/
-target/
-*.tar.gz
-*.tar.bz2
-*.tar.xz
+# System files
+.DS_Store
+Thumbs.db
+
+# Compressed files
 *.zip
 *.gz
+*.tar
+*.tgz
 *.bz2
 *.xz
 *.7z
@@ -66,4 +39,36 @@ target/
 *.Z
 *.lz
 *.lzo
+*.tar.gz
+*.tar.bz2
+*.tar.xz
+*.tar.zst
+
+# Binary/compiled files
+*.exe
+*.dll
+*.so
+*.a
+*.out
+
+# Dependencies and build artifacts
+node_modules/
+venv/
+.venv/
+__pycache__/
+dist/
+build/
+target/
+.gradle/
+.mypy_cache/
+.pytest_cache/
+coverage/
+htmlcov/
+.julia/
+zig*/
+julia-*/
+
+# Shell script backup (since 7kLpL1CtkZ.sh was added)
+*.sh~
+*~
 ```
