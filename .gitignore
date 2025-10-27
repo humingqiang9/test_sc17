@@ -1,18 +1,7 @@
 ```
-# Compiled and build artifacts
-*.php~
+# JSON files that appear to be temporary or generated
+*.json
 
-# Environment
-.env
-.env.local
-*.env.*
-
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-
-# Editors
-.vscode/
-.idea/
+# If these are build artifacts or temporary files, ignore them
+# Otherwise, JSON files should typically be version controlled
 ```
