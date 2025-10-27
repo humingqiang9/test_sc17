@@ -1,36 +1,25 @@
-```yaml
-# Kubernetes manifests
-*.yaml
-*.yml
-
-# If this is a Kubernetes project with potential build artifacts
+```
+*.pyc
+__pycache__/
+*.pyo
+*.pyd
+*.so
+*.egg-info/
 dist/
 build/
-target/
-
-# Editor/IDE files
+.coverage
+htmlcov/
+.pytest_cache/
+.mypy_cache/
 .vscode/
 .idea/
 *.swp
 *.swo
 *.tmp
-
-# Logs
 *.log
-
-# Environment files
+.DS_Store
+Thumbs.db
 .env
 .env.local
 *.env.*
-
-# Dependency/cache directories (if any)
-node_modules/
-__pycache__/
-.venv/
-venv/
-.mypy_cache/
-.pytest_cache/
-coverage/
-htmlcov/
-.gradle/
 ```
