@@ -1,1 +1,4 @@
-Nothing needs to be added to .gitignore since the changes only include source/config files (backup_script.sh, test_file.txt) without any build artifacts, dependencies, or temporary files.
+```
+# Protocol buffer files
+*.proto
+```
