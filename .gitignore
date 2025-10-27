@@ -1,43 +1,28 @@
 ```
-# Compiled and build artifacts
-*.pyc
-__pycache__/
+# Build artifacts
+zig-cache/
+zig-out/
+*.zig-cache
 *.o
 *.obj
 *.exe
-*.dll
-*.so
-*.a
 *.out
-*.nims
-nimcache/
 
 # Dependencies
-.venv/
-venv/
-node_modules/
-.nimble/
-nimble-cache/
+deps/
+zig-*/
 
 # Logs and temp files
 *.log
 *.tmp
 *.swp
-*.swo
-
-# Environment
-.env
-.env.local
-.env.*
 
 # Editors
 .vscode/
 .idea/
-*.swp
-*.swo
 
-# Build directories
-dist/
-build/
-target/
+# Environment
+.env
+.env.local
+*.env.*
 ```
