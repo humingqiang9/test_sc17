@@ -1,1 +1,9 @@
-Nothing to ignore - the change list contains only a source code file (.pl - Perl file) and no build artifacts, dependencies, or temporary files.
+```
+# Configuration files
+*.ini
+
+# Environment files
+.env
+.env.local
+*.env.*
+```
