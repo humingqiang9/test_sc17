@@ -1,4 +1,1 @@
-```
-# Thrift generated files
-*.thrift
-```
+Nothing to ignore - the added files are PowerShell scripts (.ps1) which are source code files and should be tracked in version control.
