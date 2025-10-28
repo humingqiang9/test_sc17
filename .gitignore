@@ -1,14 +1,5 @@
-```
-# Compiled and build artifacts
-*.o
-*.obj
-*.out
+(date-format.pipe.ts is a source file, so no ignores needed)
 
-# Logs and temp files
-*.log
-*.tmp
+```ts
 
-# Editors
-*.swp
-*.swo
 ```
