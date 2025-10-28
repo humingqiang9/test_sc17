@@ -1,4 +1,26 @@
 ```
-# GraphQL schema files are source code - don't ignore them
-# The added schema_728738397.graphql file should be tracked
+# Elixir compile info files
+elixir_test/compile_info_*.ex
+
+# Dependencies
+deps/
+_build/
+ebin/
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Logs
+*.log
+
+# Temporary files
+*.tmp
 ```
