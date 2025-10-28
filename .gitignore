@@ -1,4 +1,1 @@
-```
-# Swap result files
-swap_result_*.txt
-```
+Nothing should be ignored based on the provided file changes. The added file `click-counter-app.vue` is a source code file that should be tracked in version control.
