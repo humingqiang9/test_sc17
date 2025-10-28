@@ -1,48 +1,60 @@
-```
-# Kotlin compiler distribution
-kotlinc/
-kotlin-compiler*.zip
+```yaml
+# Configuration files
+*.yml
+*.yaml
 
-# Build artifacts
-build/
-dist/
+# Ansible specific
+*.retry
+*.log
+.vault_pass
+inventory/vagrant-*.ini
+*.gcda
+*.gcno
+*.gcov
+*.profdata
+*.profraw
+*.prof
+*.so
+*.dylib
+*.dll
+*.exe
+*.out
+*.o
+*.obj
+*.pyc
+*.pyo
+*.pyd
 *.jar
+*.war
+*.ear
 *.class
-
-# Dependencies
-.gradle/
-node_modules/
-venv/
-.venv/
-__pycache__/
-*.egg-info/
-
-# IDE files
-.idea/
-.vscode/
 *.iml
+*.ipr
 *.iws
 *.swp
 *.swo
-
-# Logs
-*.log
-
-# Environment
-.env
-.env.local
-*.env.*
-
-# System files
+*~
 .DS_Store
 Thumbs.db
-
-# Coverage
+node_modules/
+__pycache__/
+.venv/
+venv/
+.env
+.env.local
+.env.*
 coverage/
 htmlcov/
 .coverage
-
-# Compressed files
+.mypy_cache/
+.pytest_cache/
+.tox/
+dist/
+build/
+target/
+.gradle/
+.vscode/
+.idea/
 *.zip
 *.gz
 *.tar
