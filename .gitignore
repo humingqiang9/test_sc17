@@ -1,11 +1,4 @@
 ```
-*.hs#
-*.o
-*.hi
-*.log
-*.tmp
-*.swp
-*~
-.DS_Store
-Thumbs.db
+# Compiled and build artifacts
+*.fs
 ```
