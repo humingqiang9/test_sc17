@@ -1,33 +1,10 @@
 ```
 # Compiled and build artifacts
-*.f
-*.o
-*.obj
-*.out
-
-# Dependencies
-venv/
-.venv/
-__pycache__/
-*.pyc
-*.pyo
-*.pyd
+*.pl~
 
 # Logs and temp files
-*.log
 *.tmp
 *.swp
-*.swo
-
-# Editors
-.vscode/
-.idea/
-*.swp
-*.swo
-
-# System files
-.DS_Store
-Thumbs.db
 
 # Environment
 .env
