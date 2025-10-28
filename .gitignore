@@ -1,1 +1,4 @@
-Nothing to ignore - the change list contains only a Perl source file (.pl) which is a source code file and should not be ignored.
+```
+# Configuration files
+*.hcl
+```
