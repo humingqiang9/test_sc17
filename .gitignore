@@ -1,1 +1,37 @@
-Nothing to ignore - the added file 'ancestor_relations.pl' is a source code file (.pl extension indicates Perl/Prolog source file) and should be tracked in version control. No build artifacts, dependencies, or temporary files are present in the changes.
+```
+# Compiled files
+*.class
+
+# Dependencies
+__pycache__/
+*.pyc
+*.pyo
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Logs
+*.log
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Coverage
+coverage/
+htmlcov/
+.coverage
+
+# Build directories
+dist/
+build/
+target/
+```
