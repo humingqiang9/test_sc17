@@ -1,8 +1,1 @@
-```
-# Backup files
-backup_*.sh
-backup_*.txt
-
-# Test files
-test_file.txt
-```
+Nothing should be ignored based on the provided file changes, as they only contain Python source files (.py) which are legitimate source code files.
