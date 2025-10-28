@@ -1,3 +1,11 @@
 ```
-# Configuration and source files only - no build artifacts or dependencies to ignore
+# Compiled files
+*.cr
+
+# Temp files
+*.tmp
+temp_*
+
+# Logs
+*.log
 ```
