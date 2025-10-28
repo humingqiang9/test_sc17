@@ -1,11 +1,19 @@
 ```
-# Compiled files
-*.cr
+# Compiled and build artifacts
+*.pl~
+*.prolog~
 
-# Temp files
+# Logs and temp files
 *.tmp
-temp_*
-
-# Logs
 *.log
+
+# Editor/IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# System files
+.DS_Store
+Thumbs.db
 ```
