@@ -1,33 +1,48 @@
 ```
-# Dependencies
-node_modules/
+# Lua build artifacts and temp files
+*.luac
+.luac
+*.tmp
+*.temp
 
-# Environment
+# Environment files
 .env
 .env.local
-.env.*
-
-# Build artifacts
-dist/
-build/
-*.pyc
-__pycache__/
+*.env.*
 
 # Logs
 *.log
 
-# Editor/IDE
+# Editor/IDE files
 .vscode/
 .idea/
 *.swp
 *.swo
 
+# Dependencies and build directories
+node_modules/
+venv/
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+build/
+dist/
+target/
+.gradle/
+.cargo/
+zig-cache/
+zig-out/
+
 # System files
 .DS_Store
 Thumbs.db
 
-# Package lock
-package-lock.json
+# Coverage
+coverage/
+htmlcov/
+.coverage
 
 # Compressed files
 *.zip
@@ -52,5 +67,4 @@ package-lock.json
 *.tar.bz2
 *.tar.xz
 *.tar.zst
-
 ```
