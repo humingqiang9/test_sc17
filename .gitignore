@@ -1,28 +1,4 @@
 ```
-# Build artifacts
-zig-cache/
-zig-out/
-*.zig-cache
-*.o
-*.obj
-*.exe
-*.out
-
-# Dependencies
-deps/
-zig-*/
-
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-
-# Editors
-.vscode/
-.idea/
-
-# Environment
-.env
-.env.local
-*.env.*
+# SQL query files
+*.sql
 ```
