@@ -1,1 +1,1 @@
-(book_ddd807b4.json is a data file, not a build artifact, dependency, or temp file - it appears to be source content that should be tracked)
+(recipe_2f1a8b4e.rb is a source/config file, not a build artifact or temp file, so no .gitignore rules needed)
