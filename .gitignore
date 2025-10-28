@@ -1,56 +1,9 @@
-```
-# Kotlin/Java build artifacts
-*.class
-*.jar
-*.war
-*.ear
-*.zip
-*.tar
-*.tar.gz
-*.tar.bz2
-*.tar.xz
-*.7z
-*.rar
-*.gz
-*.bz2
-*.xz
-*.Z
-*.lz
-*.lzo
-*.lz4
-*.lzh
-*.cab
-*.arj
-*.rpm
-*.deb
-*.zst
+```bash
+# Temporary and backup scripts
+*.sh~
 
-# Kotlin compiler and runtime
-kotlinc/
-kotlin-compiler-*.zip
-
-# Gradle
-.gradle/
-build/
-target/
-
-# Temporary files
-*.tmp
-*.temp
-*.log
-
-# IDE files
-.vscode/
-.idea/
-*.swp
-*.swo
-
-# System files
-.DS_Store
-Thumbs.db
-
-# Environment files
-.env
-.env.local
-*.env.*
+# Backup files
+*~
+.bak
+.backup
 ```
