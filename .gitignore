@@ -1,1 +1,3 @@
-Nothing needs to be added to .gitignore for this change list. The added file `MyRandomViewController.swift` is a source code file that should be tracked in version control.
+Nothing should be ignored in this case, as the added file `create_user_mutation.graphql` is a source code file that should be tracked in version control. The change list contains only a GraphQL source file without any build artifacts, dependencies, or temporary files that would require ignoring.
+
+Therefore, the .gitignore should remain empty.
