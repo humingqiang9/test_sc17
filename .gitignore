@@ -1,14 +1,25 @@
 ```
 # Compiled and build artifacts
-*.pl~
+*.pyc
+__pycache__/
+*.o
+*.obj
+*.jl.c
+*.so
+*.dylib
+*.dll
+*.exe
+*.out
+
+# Dependencies
+.julia/
+*.julia_packages/
+*.julia_environments/
+*.julia_artifacts/
 
 # Logs and temp files
-*.tmp
 *.log
-
-# Editors
-.vscode/
-.idea/
+*.tmp
 *.swp
 *.swo
 
@@ -16,4 +27,26 @@
 .env
 .env.local
 *.env.*
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Build and distribution
+build/
+dist/
+*.tar.gz
+*.zip
+
+# Coverage
+.coverage
+coverage/
+htmlcov/
+
+# Julia-specific
+*.ji
+*.lock
+Manifest.toml
 ```
