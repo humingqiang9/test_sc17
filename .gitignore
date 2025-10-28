@@ -1,11 +1,1 @@
-```
-*.hs#
-*.o
-*.hi
-*.log
-*.tmp
-*.swp
-*~
-.DS_Store
-Thumbs.db
-```
+Nothing should be ignored based on the provided file changes. The added file 'ZQb5a3XDmkTV.groovy' appears to be a source code file that should be tracked in version control.
