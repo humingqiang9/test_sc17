@@ -1,1 +1,4 @@
-Nothing should be ignored - the added files are source code files (.m files) which should be tracked in version control.
+```
+# XML files
+*.xml
+```
