@@ -1,3 +1,1 @@
-(restart_service_playbook.yml is a source/config file, and there are no build artifacts, dependencies, or temp files in the changes)
-
-(empty — output nothing)
+Nothing to ignore - the added file `fortran_loop.f90` is a source code file and should not be ignored.
