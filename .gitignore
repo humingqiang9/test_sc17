@@ -1,1 +1,149 @@
-Nothing should be ignored in this case, as only a Python source file (.py) was added and there are no build artifacts, dependencies, or temporary files in the changes.
+```
+# Compiled and build artifacts
+*.class
+*.o
+*.obj
+*.out
+
+# Dependencies
+*.jar
+*.war
+*.ear
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Editors
+.vscode/
+.idea/
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Coverage and testing
+coverage/
+htmlcov/
+*.coverage
+.coverage.*
+
+# Build directories
+target/
+build/
+dist/
+
+# Python specific
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+.venv/
+pip-log.txt
+pip-delete-this-directory.txt
+.tox/
+.coverage
+.nox/
+.pytest_cache/
+.mypy_cache/
+
+# Node.js specific
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+node_modules/
+dist/
+build/
+.nyc_output/
+coverage/
+*.log
+
+# Java specific
+*.class
+*.jar
+*.war
+*.ear
+.DS_Store
+Thumbs.db
+
+# C/C++ specific
+*.o
+*.obj
+*.so
+*.a
+*.dll
+*.exe
+*.out
+*.log
+*.tmp
+
+# Go specific
+*.o
+*.so
+*.exe
+*.log
+*.tmp
+
+# Ruby specific
+*.gem
+*.rbc
+.bundle/
+.coverage
+ InstalledFiles
+gem.build_complete
+lib/bundler/man/
+pkg/
+rdoc/
+test/tmp/
+test/version_tmp/
+tmp/
+
+# Rust specific
+target/
+Cargo.lock
+
+# Compressed files
+*.zip
+*.gz
+*.tar
+*.tgz
+*.bz2
+*.xz
+*.7z
+*.rar
+*.zst
+*.lz4
+*.lzh
+*.cab
+*.arj
+*.rpm
+*.deb
+*.Z
+*.lz
+*.lzo
+*.tar.gz
+*.tar.bz2
+*.tar.xz
+*.tar.zst
+
+# System files
+.DS_Store
+Thumbs.db
+ehthumbs.db
+Icon?
+.directory
+.Trashes
+*.nib
+*~
+.DS_Store?
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+```
