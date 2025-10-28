@@ -1,1 +1,28 @@
-Nothing to ignore - the change list contains only a source code file (.cpp) without any build artifacts, dependencies, or temporary files.
+```
+# Compiled and build artifacts
+*.plc
+*.plx
+*.o
+*.obj
+*.out
+
+# Dependencies
+cpan/
+lib/
+blib/
+pm_to_blib
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Editors
+.vscode/
+.idea/
+
+# Environment
+.env
+.env.local
+*.env.*
+```
