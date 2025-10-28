@@ -1,24 +1,49 @@
 ```
-# Temporary files
-*.tmp
-*.swp
-*.swo
+# Compiled and binary files
+*.ex
+*.pyc
+*.class
+*.o
+*.obj
+*.exe
+*.dll
+*.so
+*.a
+*.out
 
-# Logs
-*.log
+# Dependencies
+node_modules/
+venv/
+.venv/
+__pycache__/
+dist/
+build/
+target/
+.gradle/
+.mypy_cache/
+.pytest_cache/
 
-# Environment files
-.env
-.env.local
-*.env.*
-
-# Editors/IDE
+# Editors
 .vscode/
 .idea/
+*.swp
+*.swo
 
 # System files
 .DS_Store
 Thumbs.db
+.env
+.env.local
+*.env.*
+
+# Logs and temp files
+*.log
+*.tmp
+
+# Coverage
+coverage/
+htmlcov/
+.coverage
 
 # Compressed files
 *.zip
@@ -43,32 +68,4 @@ Thumbs.db
 *.tar.bz2
 *.tar.xz
 *.tar.zst
-
-# Binary/compiled files
-*.exe
-*.dll
-*.so
-*.a
-*.out
-
-# Dependencies and build artifacts
-node_modules/
-venv/
-.venv/
-__pycache__/
-dist/
-build/
-target/
-.gradle/
-.mypy_cache/
-.pytest_cache/
-coverage/
-htmlcov/
-.julia/
-zig*/
-julia-*/
-
-# Shell script backup (since 7kLpL1CtkZ.sh was added)
-*.sh~
-*~
 ```
