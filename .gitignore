@@ -1,62 +1,29 @@
 ```
-# Compiled files
-*.csproj.user
-*.userprefs
-*.suo
-*.user
-*.aps
-*.ncb
+# Compiled and build artifacts
+*.pyc
+__pycache__/
+*.o
 *.obj
-*.log
-*.ilk
-*.iobj
-*.ipdb
-*.pdb
-*.tlog
-*.res
-*.cache
-*.dotSettings.user
-*.VC.db
-*.VC.VC.opendb
-
-# Build results
-[Dd]ebug/
-[Dd]ebugPublic/
-[Rr]elease/
-[Rr]eleases/
-x64/
-x86/
+dist/
 build/
-bld/
-[Bb]in/
-[Oo]bj/
+*.html
 
-# Visual Studio files
-.vs/
-*.VC.VC.opendb
-*.VC.db
+# Dependencies
+.venv/
+venv/
+node_modules/
 
-# Visual Studio Code
-.vscode/
-
-# User-specific files
-*.userprefs
-*.suo
-*.user
-*.sln.docstates
+# Logs and temp files
+*.log
+*.tmp
+*.swp
 
 # Environment
 .env
 .env.local
 *.env.*
 
-# OS generated files
-.DS_Store
-.DS_Store?
-._*
-.Spotlight-V100
-.Trashes
-ehthumbs.db
-Thumbs.db
-desktop.ini
+# Editors
+.vscode/
+.idea/
 ```
