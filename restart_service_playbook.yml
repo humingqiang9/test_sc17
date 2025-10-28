@@ -1,0 +1,19 @@
+---
+- name: Restart a service
+  hosts: localhost
+  become: yes
+  tasks:
+    - name: Restart service
+      systemd:
+        name: "{{ service_name | default('apache2') }}"
+        state: restarted
+      notify: Verification task
+
+    - name: Reload systemd daemon
+      systemd:
+        daemon_reload: yes
+
+  handlers:
+    - name: Verification task
+      debug:
+        msg: "Service has been restarted successfully"
