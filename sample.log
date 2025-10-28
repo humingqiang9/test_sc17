@@ -1,0 +1,12 @@
+2023-10-01 10:00:01 INFO Application started
+2023-10-01 10:00:02 DEBUG Initializing modules
+2023-10-01 10:00:03 ERROR Database connection failed
+2023-10-01 10:00:04 INFO Retrying connection
+2023-10-01 10:00:05 ERROR Authentication error
+2023-10-01 10:00:06 DEBUG Connection parameters: host=localhost
+2023-10-01 10:00:07 ERROR Failed to connect to database
+2023-10-01 10:00:08 INFO Fallback mechanism activated
+2023-10-01 10:00:09 INFO System running in safe mode
+2023-10-01 10:00:10 ERROR Critical failure in module X
+2023-10-01 10:00:11 DEBUG Error code: 500
+2023-10-01 10:00:12 INFO Shutdown sequence initiated
