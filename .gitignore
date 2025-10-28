@@ -1,6 +1,27 @@
 ```
-# R-specific files
-*.Rproj.user/
-.Rhistory
-.RData
+# Compiled and build artifacts
+*.mex*
+*.o
+*.obj
+*.a
+*.so
+*.dll
+*.exe
+*.out
+
+# Dependencies
+.m/  # MATLAB cache directories
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Editors
+.vscode/
+.idea/
+
+# System files
+.DS_Store
+Thumbs.db
 ```
