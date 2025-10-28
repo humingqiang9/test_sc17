@@ -1,5 +1,4 @@
-```
-# CI/CD
-.gitlab-ci.yml
-*.yml
-```
+(memory_check.sh and run_memory_check.sh are shell script files, which are source code files that should not be ignored)
+
+# No build artifacts, dependencies, or temporary files detected
+# Only shell script source files added, no ignores needed
