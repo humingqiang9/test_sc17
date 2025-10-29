@@ -2,26 +2,6 @@
 # Compiled and build artifacts
 *.pyc
 __pycache__/
-*.o
-*.obj
-*.cmi
-*.cmo
-*.cmx
-*.cma
-*.cmxa
-*.annot
-*.spot
-*.spit
-*.cmt
-*.cmti
-*.exe
-*.out
-
-# Dependencies
-.opam/
-_dune/
-_build/
-esy.lock/
 
 # Logs and temp files
 *.log
@@ -36,18 +16,4 @@ esy.lock/
 # Editors
 .vscode/
 .idea/
-*.swp
-*.swo
-
-# Distribution and build artifacts
-dist/
-build/
-target/
-*.tar.gz
-*.zip
-
-# OCaml specific
-*.native
-*.byte
-.dune
 ```
