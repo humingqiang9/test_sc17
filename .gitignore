@@ -1,1 +1,7 @@
-Nothing should be ignored based on the provided file changes. The added file `user_interface_12345.ts` is a TypeScript source file that should be tracked in version control.
+```
+# Compiled and build artifacts
+*.o
+*.obj
+*.out
+*.asm
+```
