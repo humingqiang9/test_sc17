@@ -1,1 +1,1 @@
-Nothing should be ignored based on the provided file changes. The added file `person_0cd3af5f.rb` is a source code file that should be tracked in version control.
+Nothing should be ignored based on the provided file changes, as they are all source/config files (.md and .txt files).
