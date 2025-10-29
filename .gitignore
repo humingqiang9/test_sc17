@@ -1,1 +1,41 @@
-(circle_area.lua is a source code file, and there are no build artifacts, dependencies, or temporary files in the changes)
+```
+# Generated from file changes
+# Thrift generated files
+*.thrift.g
+*.thrift.cpp
+*.thrift.h
+*.thrift.js
+*.thrift.py
+*.thrift.rb
+*.thrift.java
+*.thrift.php
+*.thrift.perl
+*.thrift.cocoa
+*.thrift.csharp
+*.thrift.go
+*.thrift.d
+*.thrift.st
+*.thrift.erl
+*.thrift.hs
+*.thrift.rs
+*.thrift.swift
+*.thrift.ml
+*.thrift.rs
+*.thrift.go
+*.thrift.py
+*.thrift.rb
+*.thrift.js
+*.thrift.php
+*.thrift.perl
+*.thrift.cocoa
+*.thrift.csharp
+*.thrift.go
+*.thrift.d
+*.thrift.st
+*.thrift.erl
+*.thrift.hs
+*.thrift.rs
+*.thrift.swift
+*.thrift.ml
+*.thrift.rs
+```
