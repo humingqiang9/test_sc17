@@ -1,1 +1,42 @@
-Nothing should be ignored based on the provided file changes. The added file 'nzv65sx1ax.py' is a Python source file and should not be ignored.
+```
+# Compiled and build artifacts
+*.o
+*.obj
+*.hi
+*.chi
+*.chs
+
+# Dependencies
+.stack-work/
+.cabal-sandbox/
+dist/
+dist-newstyle/
+build/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Editors
+.vscode/
+.idea/
+
+# Haskell-specific
+.hie
+*.dyn_o
+*.dyn_hi
+*.p_o
+*.p_hi
+*.s
+*.hc
+*.hcr
+*.hpc
+*.tix
+*.mix
+*.hi-boot
+*.dump-hi
+*.dump-boot
+*.hie-boot
+*.hcr-boot
+```
