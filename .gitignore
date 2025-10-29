@@ -1,4 +1,1 @@
-```
-# JSON files
-*.json
-```
+Nothing to output - the change list contains only a source code file (.groovy) which should not be ignored.
