@@ -1,1 +1,50 @@
-Nothing needs to be added to .gitignore for this change list. The added file `MyRandomViewController.swift` is a source code file that should be tracked in version control.
+```
+# Compiled and build artifacts
+*.solc
+*.bin
+*.abi
+*.json
+
+# Dependencies
+node_modules/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Editors
+.vscode/
+.idea/
+
+# Coverage
+coverage/
+htmlcov/
+.coverage
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+.venv/
+pip-log.txt
+pip-delete-this-directory.txt
+.tox/
+.coverage*
+.noserc
+.pytest_cache/
+.mypy_cache/
+
+# Build directories
+build/
+dist/
+```
