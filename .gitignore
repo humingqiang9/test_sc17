@@ -1,46 +1,41 @@
 ```
-# Kotlin compiler distribution
-kotlinc/
-kotlin-compiler*.zip
+# Jenkins-related files
+*.log
+*.tmp
+*.swp
 
-# Build artifacts
-build/
-dist/
-*.jar
-*.class
+# Common build artifacts
+*.o
+*.obj
+*.out
+*.exe
+*.dll
+*.so
+*.a
 
-# Dependencies
-.gradle/
+# Common directories
 node_modules/
+__pycache__/
+.pycache/
 venv/
 .venv/
-__pycache__/
-*.egg-info/
-
-# IDE files
-.idea/
-.vscode/
-*.iml
-*.iws
-*.swp
-*.swo
-
-# Logs
-*.log
-
-# Environment
 .env
 .env.local
 *.env.*
+target/
+.gradle/
+build/
+dist/
+coverage/
+htmlcov/
+.mypy_cache/
+.pytest_cache/
+.vscode/
+.idea/
 
 # System files
 .DS_Store
 Thumbs.db
-
-# Coverage
-coverage/
-htmlcov/
-.coverage
 
 # Compressed files
 *.zip
