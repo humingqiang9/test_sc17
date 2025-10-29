@@ -1,5 +1,7 @@
 ```
 # Compiled and build artifacts
+*.pp
+*.pyc
 *.o
 *.obj
 *.exe
@@ -11,12 +13,12 @@
 # Dependencies
 .venv/
 venv/
-node_modules/
 __pycache__/
-.mypy_cache/
-.pytest_cache/
+node_modules/
 dist/
 build/
+.mypy_cache/
+.pytest_cache/
 target/
 .gradle/
 
@@ -39,7 +41,12 @@ target/
 .DS_Store
 Thumbs.db
 
-# Common compressed files
+# Coverage
+coverage/
+htmlcov/
+.coverage
+
+# Compressed files
 *.zip
 *.gz
 *.tar
@@ -58,8 +65,4 @@ Thumbs.db
 *.Z
 *.lz
 *.lzo
-*.tar.gz
-*.tar.bz2
-*.tar.xz
-*.tar.zst
 ```
