@@ -1,1 +1,28 @@
-(random_numbers_1761588103513234326.go is a source code file, so it should not be ignored)
+```
+# Database files
+*.db
+
+# Python
+*.pyc
+__pycache__/
+*.pyo
+*.pyd
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Editors
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+```
