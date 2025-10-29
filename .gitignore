@@ -1,1 +1,16 @@
-Nothing needs to be added to .gitignore for this change list. The added file `get_processes.ps1` is a PowerShell script source file, which should be tracked in version control.
+```
+# Compiled and build artifacts
+*.pl~
+
+# Logs and temp files
+*.tmp
+*.log
+
+# Editors
+.vscode/
+.idea/
+
+# System files
+.DS_Store
+Thumbs.db
+```
