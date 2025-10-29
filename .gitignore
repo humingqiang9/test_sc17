@@ -1,1 +1,4 @@
-Nothing should be ignored based on the provided file changes. The added files are markdown documentation files (.md) which are source content and should be tracked in version control.
+```
+# Configuration and deployment files
+k8s-service-config-*.yaml
+```
