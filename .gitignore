@@ -1,4 +1,1 @@
-```
-# Swap result files
-swap_result_*.txt
-```
+Nothing should be ignored - the added files are all Python source files (.py) which are source code and should be tracked in version control.
