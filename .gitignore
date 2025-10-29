@@ -1,1 +1,9 @@
-Nothing should be ignored based on the provided file changes. The only added file is 'LoginForm.vue', which is a source code file and should not be added to .gitignore.
+```
+# Compiled Python files
+*.pyc
+__pycache__/
+
+# Test files (if they contain artifacts)
+*.pytest_cache/
+.pytest_cache/
+```
