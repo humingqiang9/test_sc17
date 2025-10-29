@@ -1,1 +1,24 @@
-Nothing to output - the added file 'puppet_network_config.rb' is a source code file and should not be ignored.
+```
+# Compiled and build artifacts
+*.plc
+*.plx
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Editors
+.vscode/
+.idea/
+
+# Perl-specific
+*.pl~
+*.plx~
+perl_email_finder_script.pl.bak
+```
