@@ -1,5 +1,1 @@
-(person.rb is a source file, so no .gitignore content is needed)
-
-```ruby
-
-```
+Nothing needs to be added to .gitignore for this change list. The added file 'date-formatter.pipe.ts' is a source code file that should be tracked in version control.
