@@ -1,1 +1,14 @@
-Nothing to output - the added file 'flask_app_12345.py' is a source code file and should not be ignored.
+```
+# Temporary files
+*.tmp
+*.swp
+*.swo
+
+# Environment files
+.env
+.env.local
+.env.*
+
+# Random temporary files
+.random_filename
+```
