@@ -1,14 +1,5 @@
-```
-# Compiled and build artifacts
-*.o
-*.obj
-*.out
+(numbers_loop.f90 is a source code file, so no .gitignore rules needed)
 
-# Logs and temp files
-*.log
-*.tmp
+```gitignore
 
-# Executables
-max_finder
-max_result_*.txt
 ```
