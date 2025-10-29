@@ -1,1 +1,16 @@
-Nothing should be ignored based on the provided file changes. The added file 'user-profile.component.ts' is a source code file that should be tracked in version control.
+```
+# Image files (generated)
+*.png
+
+# Python compiled files
+*.pyc
+__pycache__/
+
+# Logs and temp files
+*.log
+*.tmp
+
+# Editors
+.vscode/
+.idea/
+```
