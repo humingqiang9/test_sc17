@@ -1,1 +1,36 @@
-Nothing should be ignored in this case, as only a JavaScript source file (`fib_235813.js`) was added without any build artifacts, dependencies, or temporary files.
+```
+# Generated from file changes
+# Thrift generated files
+*.thrift.g
+*.thrift.c
+*.thrift.h
+*.thrift.js
+*.thrift.py
+*.thrift.java
+*.thrift.rb
+*.thrift.php
+*.thrift.perl
+*.thrift.cpp
+*.thrift.cc
+*.thrift.cs
+*.thrift.go
+*.thrift.swift
+*.thrift.d
+*.thrift.lua
+*.thrift.csharp
+*.thrift.st
+*.thrift.js
+*.thrift.py
+*.thrift.rb
+*.thrift.php
+*.thrift.perl
+*.thrift.cpp
+*.thrift.cc
+*.thrift.cs
+*.thrift.go
+*.thrift.swift
+*.thrift.d
+*.thrift.lua
+*.thrift.csharp
+*.thrift.st
+```
