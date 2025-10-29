@@ -1,9 +1,11 @@
-```
-# Terraform files
-*.tfstate
-*.tfstate.*
-*.tfvars
-.terraform/
-terraform.tfstate
-terraform.tfstate.backup
+```bash
+# Shell script backups
+*.sh~
+
+# Temporary files
+*.tmp
+*.swp
+
+# Logs
+*.log
 ```
