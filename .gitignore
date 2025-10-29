@@ -1,1 +1,26 @@
-Nothing to output - the added file 'word_freq_counter.pl' is a source code file (.pl extension) and no build artifacts, dependencies, or temporary files are present in the changes.
+```
+# Compiled and build artifacts
+*.pyc
+__pycache__/
+*.rs.bk
+target/
+
+# Dependencies
+Cargo.lock
+*.toml.bk
+
+# Environment
+*.env*
+.env
+
+# Logs and temp files
+*.log
+*.tmp
+
+# Editors
+.vscode/
+.idea/
+
+# User data files
+user_data_*.json
+```
