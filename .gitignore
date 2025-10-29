@@ -1,8 +1,1 @@
-```
-# Protobuf generated files
-*.pb.go
-*.pb.js
-*.pb.py
-*.proto.bak
-*.proto~
-```
+Nothing should be ignored based on the provided file changes. The added files (`django_view.py` and `lrxd7vah.py`) are Python source files, which should not be ignored.
