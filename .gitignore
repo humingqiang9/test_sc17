@@ -1,1 +1,1 @@
-Nothing should be ignored based on the provided file changes. The added files are markdown documentation files (.md) which are source content and should be tracked in version control.
+Nothing to ignore - the change list contains only a source code file (.lua) and no build artifacts, dependencies, or temp files.
