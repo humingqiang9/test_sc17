@@ -1,4 +1,8 @@
 ```
-# Compiled and build artifacts
-*.ex
+# JSON files that might be temporary/api responses
+*.json
+
+# If these are API response files, ignore them
+api_response.json
+m30qHWiRRAmt.json
 ```
