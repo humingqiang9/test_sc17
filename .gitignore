@@ -1,28 +1,5 @@
-```
-# Build artifacts
-zig-cache/
-zig-out/
-*.zig-cache
-*.o
-*.obj
-*.exe
-*.out
+(date-format.pipe.ts is a source file, no build artifacts, dependencies, or temp files in the changes - output empty)
 
-# Dependencies
-deps/
-zig-*/
+```ts
 
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-
-# Editors
-.vscode/
-.idea/
-
-# Environment
-.env
-.env.local
-*.env.*
 ```
