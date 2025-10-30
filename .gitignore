@@ -1,7 +1,4 @@
-```
-# XML files (if they are generated/temporary)
-*.xml
-
-# If this is a specific generated file, ignore it specifically
-student_info_*.xml
+```yaml
+# Config file for nginx deployment
+!nginx-deployment.yaml
 ```
