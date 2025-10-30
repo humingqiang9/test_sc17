@@ -1,4 +1,29 @@
-```
-# XML files
-*.xml
+```kotlin
+# Compiled and build artifacts
+*.class
+*.jar
+*.war
+*.ear
+*.kotlin_metadata
+*.kotlin_built
+# Dependencies
+.gradle/
+build/
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+# Environment
+.env
+.env.local
+.env.*
+# Editors
+.vscode/
+.idea/
+*.iml
+*.iws
+*.ipr
+# System files
+.DS_Store
+Thumbs.db
 ```
