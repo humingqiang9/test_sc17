@@ -1,3 +1,26 @@
-(restart_service_playbook.yml is a source/config file, and there are no build artifacts, dependencies, or temp files in the changes)
+```
+# Compiled and build artifacts
+*.nimble
+nimcache/
+*.o
+*.obj
+*.out
 
-(empty — output nothing)
+# Dependencies
+.nimble/
+nimbledeps/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Editors
+.vscode/
+.idea/
+
+# Environment
+.env
+.env.local
+*.env.*
+```
