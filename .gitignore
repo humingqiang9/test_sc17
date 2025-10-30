@@ -1,5 +1,20 @@
 ```
-# Configuration files
-*.yml
-*.yaml
+# Ruby related ignores
+*.gem
+*.rbc
+coverage/
+InstalledFiles
+pkg/
+*.lock
+*.tmp
+*.dump
+.rake_tasks
+.bundle/
+.jruby.gemset
+.rbenv-gemsets
+.rspec
+Guardfile
+Vagrantfile
+*.rbi
+.sass-cache/
 ```
