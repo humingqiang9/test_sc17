@@ -1,1 +1,4 @@
-(empty)
+```
+# Compiled and build artifacts
+*.cr
+```
