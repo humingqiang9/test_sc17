@@ -1,11 +1,4 @@
 ```
-# Compiled files
-*.cr
-
-# Temp files
-*.tmp
-temp_*
-
-# Logs
-*.log
+# Generated from file changes
+*.thrift
 ```
