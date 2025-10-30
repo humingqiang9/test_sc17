@@ -1,19 +1,19 @@
-```yaml
-# Configuration files
-*.yml
-*.yaml
-
-# Ansible specific
-*.retry
+```
+# Log files
 *.log
 
-# Backup and temp files
-*.tmp
-*.bak
-*.swp
+# Perl temporary files
+*.pl~
+*.plx~
+*.pm~
+*.pod~
 
-# Environment files
-.env
-.env.local
-*.env.*
+# Editor backup files
+*~
+*.bak
+*.tmp
+
+# OS generated files
+.DS_Store
+Thumbs.db
 ```
