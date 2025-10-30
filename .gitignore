@@ -1,1 +1,61 @@
-(empty)
+```
+# Configuration and task files
+*.yml
+*.yaml
+
+# Ansible specific
+ansible_*.yml
+*.retry
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Editors
+.vscode/
+.idea/
+
+# Python (if applicable)
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+venv/
+.venv/
+env/
+.venv*/
+pip-log.txt
+pip-delete-this-directory.txt
+.tox/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+*.log
+.git/
+.mypy_cache/
+.pytest_cache/
+.hypothesis/
+
+# Build artifacts
+dist/
+build/
+*.egg
+*.egg-info/
+.installed.cfg
+*.egg-info/
+*.so
+
+# System files
+.DS_Store
+Thumbs.db
+```
