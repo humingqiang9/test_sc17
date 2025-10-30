@@ -1,8 +1,11 @@
 ```
-# Compiled and build artifacts
-*.css.map
-*.min.css
-*.bundle.css
+# Generated TypeScript build artifacts
+*.tsbuildinfo
+*.js.map
+*.d.ts
+
+# Dependencies
+node_modules/
 
 # Logs and temp files
 *.log
@@ -12,9 +15,49 @@
 # Environment
 .env
 .env.local
-*.env.*
+.env.*
 
 # Editors
 .vscode/
 .idea/
+
+# Coverage
+coverage/
+htmlcov/
+*.coverage
+
+# Python (if applicable)
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+.venv/
+pip-log.txt
+pip-delete-this-directory.txt
+.pytest_cache/
+.mypy_cache/
+.tox/
+.coverage
+nosetests.xml
+coverage.xml
+*.cover
+*.log
+
+# Build results
+dist/
+build/
+*.min.js
+*.min.css
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
 ```
