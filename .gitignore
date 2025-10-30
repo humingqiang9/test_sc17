@@ -1,4 +1,39 @@
 ```
 # Compiled and build artifacts
-*.cr
+*.o
+*.obj
+*.ali
+*.o.adb
+*.ali.adb
+
+# Dependencies
+*.lib
+*.a
+*.so
+*.dll
+*.exe
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+*.swo
+
+# Editors
+.vscode/
+.idea/
+
+# Coverage and testing
+coverage/
+htmlcov/
+.coverage
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Environment
+.env
+.env.local
+*.env.*
 ```
