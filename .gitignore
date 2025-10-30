@@ -1,21 +1,79 @@
-```
+```crystal
 # Compiled and build artifacts
-*.tsbuildinfo
-*.js
-*.js.map
-dist/
-build/
+*.o
+*.obj
+*.so
+*.a
+*.dll
+*.exe
+*.out
+
 # Dependencies
+lib/
+deps/
+.sass-cache/
+.crystal/
+CrystalConfiguration/
+.cr/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
 node_modules/
-# Editors
-.vscode/
-.idea/
+venv/
+.venv/
+.env
+.env.local
+.env.*
+
 # Logs and temp files
 *.log
 *.tmp
 *.swp
-# Environment
-.env
-.env.local
-.env.*
+*.swo
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Coverage
+coverage/
+htmlcov/
+.coverage
+
+# Build directories
+build/
+dist/
+target/
+.gradle/
+
+# Compressed files
+*.zip
+*.gz
+*.tar
+*.tgz
+*.bz2
+*.xz
+*.7z
+*.rar
+*.zst
+*.lz4
+*.lzh
+*.cab
+*.arj
+*.rpm
+*.deb
+*.Z
+*.lz
+*.lzo
+*.tar.gz
+*.tar.bz2
+*.tar.xz
+*.tar.zst
 ```
