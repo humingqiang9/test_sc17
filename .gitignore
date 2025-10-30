@@ -1,24 +1,17 @@
 ```
-# VBA/Office files
-*.vba
-*.bas
-*.cls
-*.frm
-*.vbp
-*.ds
-*.cache
+# Compiled and build artifacts
+*.o
+*.obj
+*.out
+Makefile_compilation_rule_*.def
 
-# Python files
-*.pyc
-__pycache__/
-*.pyo
-*.pyd
+# Dependencies
+# (no dependency directories detected in changes)
 
 # Logs and temp files
 *.log
 *.tmp
-*.temp
-*.cache
+*.swp
 
 # Environment
 .env
@@ -28,18 +21,34 @@ __pycache__/
 # Editors
 .vscode/
 .idea/
-*.swp
-*.swo
 
-# Dependencies
-venv/
-.venv/
-pip-log.txt
-pip-selfcheck.json
-
-# OS generated files
+# System files
 .DS_Store
 Thumbs.db
-ehthumbs.db
-Icon?
+
+# Coverage
+coverage/
+htmlcov/
+.coverage
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.Python
+*.so
+*.egg-info/
+
+# Node.js
+node_modules/
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Build directories
+build/
+dist/
+target/
 ```
