@@ -1,0 +1,23 @@
+name: example_app
+version: 0.1.0
+
+authors:
+  - Crystal Developer <crystal@example.com>
+
+description: |
+  A simple Crystal application demonstrating the use of Shards package manager
+
+targets:
+  example_app:
+    main: example_app.cr
+
+dependencies:
+  # Add external dependencies here like:
+  # some_dependency:
+  #   github: user/repo
+  #   version: ~> 1.0
+
+development_dependencies:
+  # Add development dependencies here
+
+license: MIT
