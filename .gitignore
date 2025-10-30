@@ -1,26 +1,28 @@
 ```
-# Compiled and build artifacts
-*.o
-*.obj
-*.ali
-*.o.d
-obj/
-
-# Dependencies
-.gpr
-*.gpr
-*.cgpr
-
-# Logs and temp files
-*.log
+# Temporary files
 *.tmp
 *.swp
+*.swo
+
+# Shell script temp files
+*.sh~
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Environment
+.env
+.env.local
+*.env.*
 
 # Editors
 .vscode/
 .idea/
 
-# System files
-.DS_Store
-Thumbs.db
+# Temp file from changes
+tmp.tiOT20hDQZ.sh
 ```
