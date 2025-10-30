@@ -1,43 +1,31 @@
 ```
-# Compiled and build artifacts
-*.class
-*.o
-*.obj
-*.exe
-*.dll
+# Crystal build artifacts
 *.so
 *.a
+*.o
 *.out
 
-# Dependencies
-.gradle/
-node_modules/
-venv/
-.venv/
-__pycache__/
-.mypy_cache/
-.pytest_cache/
+# Crystal cache and temp files
+.crystal_cache/
+.cr/
+tmp/
+.DS_Store
 
-# Build directories
-build/
-dist/
-target/
-
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-
-# Environment
+# Environment files
 .env
 .env.local
 *.env.*
 
+# Logs
+*.log
+
 # Editors
 .vscode/
 .idea/
+*.swp
+*.swo
 
-# System files
-.DS_Store
-Thumbs.db
+# Dependencies (if any Crystal dependencies exist)
+lib/
+deps/
 ```
