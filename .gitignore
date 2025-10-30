@@ -1,1 +1,34 @@
-Nothing should be ignored based on the provided file changes. The added file `double_bcbd416d.erl` is a source code file (.erl extension) which should not be ignored, and there are no build artifacts, dependencies, or temporary files in the changes list.
+```
+# Compiled and build artifacts
+*.class
+*.o
+*.obj
+*.out
+*.jar
+*.war
+*.ear
+*.so
+*.dll
+*.exe
+# Dependencies
+target/
+lib/
+project/target/
+# Scala specific
+*.tasty
+*.jimple
+*.sjsir
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+# Editors
+.vscode/
+.idea/
+*.iml
+*.ipr
+*.iws
+# System files
+.DS_Store
+Thumbs.db
+```
