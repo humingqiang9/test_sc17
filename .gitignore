@@ -1,5 +1,1 @@
-```
-# Backup scripts
-backup_*.sh
-*.sh
-```
+Nothing to ignore - the added file `grades_map.dart` is a source code file that should be tracked in version control.
