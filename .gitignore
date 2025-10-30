@@ -1,21 +1,11 @@
 ```
-# Compiled and build artifacts
-*.class
-*.o
-*.obj
-*.out
-build/
-# Dependencies
-.gradle/
-# Logs and temp files
-*.log
+# Shell script backup/swap files
+*.sh.swp
+*.sh~
+random_*.sh
+
+# Temp files
 *.tmp
-*.swp
-# Environment
-.env
-.env.local
-*.env.*
-# Editors
-.vscode/
-.idea/
+*~
+.swp
 ```
