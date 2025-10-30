@@ -5,8 +5,7 @@
 *.out
 
 # Dependencies
-.julia/
-.zig/
+vendor/
 
 # Logs and temp files
 *.log
