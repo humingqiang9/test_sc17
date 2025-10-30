@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Galeria de Imagens com CSS Grid</title>
+    <style>
+        body {
+            margin: 0;
+            padding: 20px;
+            font-family: Arial, sans-serif;
+            background-color: #f5f5f5;
+        }
+        
+        .gallery-container {
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+        
+        h1 {
+            text-align: center;
+            color: #333;
+            margin-bottom: 30px;
+        }
+        
+        .image-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+            gap: 20px;
+            padding: 10px;
+        }
+        
+        .image-item {
+            background-color: white;
+            border-radius: 8px;
+            overflow: hidden;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+            transition: transform 0.3s ease;
+        }
+        
+        .image-item:hover {
+            transform: translateY(-5px);
+        }
+        
+        .image-item img {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+            display: block;
+        }
+        
+        .image-caption {
+            padding: 10px;
+            text-align: center;
+            color: #555;
+        }
+        
+        /* Responsividade */
+        @media (max-width: 600px) {
+            .image-grid {
+                grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+                gap: 10px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="gallery-container">
+        <h1>Galeria de Imagens com CSS Grid</h1>
+        <div class="image-grid">
+            <div class="image-item">
+                <img src="https://via.placeholder.com/300x200/4a90e2/ffffff?text=Imagem+1" alt="Imagem 1">
+                <div class="image-caption">Imagem 1</div>
+            </div>
+            <div class="image-item">
+                <img src="https://via.placeholder.com/300x200/7ed321/ffffff?text=Imagem+2" alt="Imagem 2">
+                <div class="image-caption">Imagem 2</div>
+            </div>
+            <div class="image-item">
+                <img src="https://via.placeholder.com/300x200/f5a623/ffffff?text=Imagem+3" alt="Imagem 3">
+                <div class="image-caption">Imagem 3</div>
+            </div>
+            <div class="image-item">
+                <img src="https://via.placeholder.com/300x200/d0021b/ffffff?text=Imagem+4" alt="Imagem 4">
+                <div class="image-caption">Imagem 4</div>
+            </div>
+            <div class="image-item">
+                <img src="https://via.placeholder.com/300x200/9013fe/ffffff?text=Imagem+5" alt="Imagem 5">
+                <div class="image-caption">Imagem 5</div>
+            </div>
+            <div class="image-item">
+                <img src="https://via.placeholder.com/300x200/50e3c2/ffffff?text=Imagem+6" alt="Imagem 6">
+                <div class="image-caption">Imagem 6</div>
+            </div>
+            <div class="image-item">
+                <img src="https://via.placeholder.com/300x200/b8e986/ffffff?text=Imagem+7" alt="Imagem 7">
+                <div class="image-caption">Imagem 7</div>
+            </div>
+            <div class="image-item">
+                <img src="https://via.placeholder.com/300x200/4a90e2/ffffff?text=Imagem+8" alt="Imagem 8">
+                <div class="image-caption">Imagem 8</div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
