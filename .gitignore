@@ -1,18 +1,1 @@
-```
-# Compiled and build artifacts
-*.php~
-
-# Environment
-.env
-.env.local
-*.env.*
-
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-
-# Editors
-.vscode/
-.idea/
-```
+Nothing should be ignored based on the provided file changes. The added file 'bihvg9pg36.md' is a markdown source file that should be tracked in version control.
