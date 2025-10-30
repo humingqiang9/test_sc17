@@ -1,24 +1,15 @@
 ```
-# Compiled and build artifacts
-*.beam
-*.app
-*.o
-*.obj
-
 # Dependencies
-.rebar3/
-_build/
-
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-
-# Editors
-.vscode/
+lib/
+# Compiled artifacts
+*.jar
+# Build system
+build/
+.gradle/
+target/
+# IDE
 .idea/
-
-# OTP specific
-*.dump
-*.core
+.vscode/
+# Logs
+*.log
 ```
