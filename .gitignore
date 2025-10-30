@@ -1,4 +1,34 @@
 ```
-# XML files
-*.xml
+# Zig build artifacts
+zig-cache/
+zig-out/
+*.o
+*.obj
+*.so
+*.dll
+*.exe
+
+# Dependencies
+.zigmod/
+deps/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# System files
+.DS_Store
+Thumbs.db
 ```
