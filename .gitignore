@@ -1,4 +1,1 @@
-```
-# SQL query files
-*.sql
-```
+Nothing needs to be added to .gitignore for this change list, as it only contains a source code file (.lua) without any build artifacts, dependencies, or temporary files.
