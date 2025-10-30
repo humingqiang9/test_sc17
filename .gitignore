@@ -1,1 +1,33 @@
-Nothing should be ignored based on the provided file changes. The added file `keras_model.py` is a source code file that should be tracked in version control.
+```
+# Compiled and build artifacts
+*.nimble
+*.nims
+*.so
+*.o
+*.obj
+*.out
+*.a
+*.lib
+*.dll
+*.exe
+build/
+dist/
+
+# Dependencies
+.nimble/
+nimcache/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Editors
+.vscode/
+.idea/
+
+# Environment
+.env
+.env.local
+*.env.*
+```
