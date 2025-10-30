@@ -1,0 +1,11 @@
+Calificaciones:
+Matemáticas: 95.5
+Español: 87.0
+Ciencias: 92.3
+Historia: 88.7
+Inglés: 90.1
+Arte: 94.2
+Educación Física: 85.6
+Química: 89.8
+Física: 91.4
+Biología: 86.9
