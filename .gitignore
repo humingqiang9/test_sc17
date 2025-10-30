@@ -1,4 +1,1 @@
-```
-# CI/CD
-.github/
-```
+Nothing to ignore - the added file 'ancestry_relations.pl' is a source code file (.pl indicates Perl source code) and should be tracked in version control. No build artifacts, dependencies, or temporary files are present in the changes.
