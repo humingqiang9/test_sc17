@@ -1,1 +1,4 @@
-Nothing to ignore - the change list contains only a source code file (.rb) without any build artifacts, dependencies, or temporary files.
+```
+# Configuration and handler files
+ansible_handler_*.yml
+```
