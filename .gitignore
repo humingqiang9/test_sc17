@@ -1,41 +1,31 @@
 ```
-# Generated from file changes
-# Thrift generated files
-*.thrift.g
-*.thrift.cpp
-*.thrift.h
-*.thrift.js
-*.thrift.py
-*.thrift.rb
-*.thrift.java
-*.thrift.php
-*.thrift.perl
-*.thrift.cocoa
-*.thrift.csharp
-*.thrift.go
-*.thrift.d
-*.thrift.st
-*.thrift.erl
-*.thrift.hs
-*.thrift.rs
-*.thrift.swift
-*.thrift.ml
-*.thrift.rs
-*.thrift.go
-*.thrift.py
-*.thrift.rb
-*.thrift.js
-*.thrift.php
-*.thrift.perl
-*.thrift.cocoa
-*.thrift.csharp
-*.thrift.go
-*.thrift.d
-*.thrift.st
-*.thrift.erl
-*.thrift.hs
-*.thrift.rs
-*.thrift.swift
-*.thrift.ml
-*.thrift.rs
+# Compiled and build artifacts
+*.plc
+*.plx
+
+# Dependencies
+lib/
+local/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Editors
+.vscode/
+.idea/
+
+# Perl-specific
+*.bs
+*.ix
+*.x
+blib/
+pm_to_blib
+_cover_db/
 ```
