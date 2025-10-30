@@ -1,35 +1,15 @@
 ```
-# Terraform files
-*.tfstate
-*.tfstate.*
-*.tfvars
-.terraform/
-.terraform.lock.hcl
+# Compiled and build artifacts
+*.o
+*.obj
+*.out
 
-# Logs and temp files
-*.log
+# Temporary and random files
 *.tmp
-*.swp
+random_*.txt
+arq_*.txt
 
-# Environment
-.env
-.env.local
-.env.*
-
-# Editors
-.vscode/
-.idea/
-
-# Dependencies
-node_modules/
-venv/
-.venv/
-__pycache__/
-*.egg-info/
-dist/
-build/
-target/
-.gradle/
-.mypy_cache/
-.pytest_cache/
+# Executables
+memory_access
+memory_access_updated
 ```
