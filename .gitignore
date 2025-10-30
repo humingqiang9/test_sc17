@@ -1,27 +1,35 @@
 ```
-# Compiled and build artifacts
-*.o
-*.obj
-*.out
-
 # Dependencies
-vendor/
+.gradle/
+node_modules/
 
-# Logs and temp files
+# Build artifacts
+build/
+target/
+
+# IDE files
+.idea/
+.vscode/
+
+# Logs
 *.log
-*.tmp
-*.swp
 
 # Environment
 .env
 .env.local
 *.env.*
 
-# Editors
-.vscode/
-.idea/
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+venv/
+.venv/
 
-# OS generated files
-.DS_Store
-Thumbs.db
+# Temp files
+*.tmp
+*.swp
+*~
 ```
