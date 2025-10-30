@@ -1,4 +1,5 @@
 ```
-# Compiled and build artifacts
-*.pp
+# Configuration files
+*.yml
+*.yaml
 ```
