@@ -1,19 +1,43 @@
 ```
-# LaTeX build artifacts
-*.aux
+# Swift build artifacts
+*.swiftmodule
+*.swiftdoc
+*.sib
+*.sib~
+*.dSYM/
+*.o
+*.a
+
+# Xcode
+*.xcodeproj/
+*.xcworkspace/
+*.xcuserdatad/
+*.xccheckout
+*.playground/
+*.lproj/
+*.app/
+
+# Build directories
+build/
+DerivedData/
+
+# Temporary files
+*.tmp
+*.temp
 *.log
-*.toc
-*.lof
-*.lot
-*.out
-*.bbl
-*.blg
-*.idx
-*.ind
-*.ilg
-*.fls
-*.fdb_latexmk
-*.synctex.gz
-*.synctex(busy)
-*.pdf
+
+# Environment
+.env
+.env.local
+.env.*
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Dependencies
+Pods/
+Carthage/
 ```
