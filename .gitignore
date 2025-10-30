@@ -1,4 +1,7 @@
 ```
-# Swap result files
-swap_result_*.txt
+# XML files (if this is a generated/build artifact)
+*.xml
+
+# If this appears to be a temporary or build-related file, ignore it
+c4d418c8.xml
 ```
