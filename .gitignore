@@ -1,3 +1,1 @@
-```
-*.tex
-```
+Nothing should be ignored based on the provided file changes. The list contains only a JavaScript source file (sumFunction.js), which should not be added to .gitignore.
