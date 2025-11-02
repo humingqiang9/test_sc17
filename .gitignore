@@ -1,1 +1,5 @@
-Nothing should be ignored based on the provided file changes. The added file `create_user_recipe.rb` is a source code file that should be tracked in version control.
+(todo-list-component-8392.jsx is a source code file, so no .gitignore rules needed)
+
+```gitignore
+
+```
