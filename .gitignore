@@ -1,1 +1,1 @@
-Nothing should be ignored based on the provided file changes. The added files are PHP source files which should be tracked in version control.
+Nothing should be ignored - the added files are source code files (.cpp and .h) which should be tracked in version control.
