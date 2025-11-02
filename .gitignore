@@ -1,18 +1,26 @@
 ```
-# Temporary files
+# Compiled and build artifacts
+*.ex
+*.o
+*.obj
+*.out
+
+# Dependencies
+node_modules/
+venv/
+.venv/
+__pycache__/
+.mypy_cache/
+.pytest_cache/
+dist/
+build/
+target/
+.gradle/
+
+# Logs and temp files
+*.log
 *.tmp
 *.swp
-*.swo
-
-# Shell script temp files
-*.sh~
-
-# System files
-.DS_Store
-Thumbs.db
-
-# Logs
-*.log
 
 # Environment
 .env
@@ -22,7 +30,39 @@ Thumbs.db
 # Editors
 .vscode/
 .idea/
+*.swp
+*.swo
 
-# Temp file from changes
-tmp.tiOT20hDQZ.sh
+# System files
+.DS_Store
+Thumbs.db
+
+# Coverage
+coverage/
+htmlcov/
+.coverage
+
+# Compressed files
+*.zip
+*.gz
+*.tar
+*.tgz
+*.bz2
+*.xz
+*.7z
+*.rar
+*.zst
+*.lz4
+*.lzh
+*.cab
+*.arj
+*.rpm
+*.deb
+*.Z
+*.lz
+*.lzo
+*.tar.gz
+*.tar.bz2
+*.tar.xz
+*.tar.zst
 ```
