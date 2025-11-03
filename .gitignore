@@ -1,4 +1,28 @@
 ```
 # Compiled and build artifacts
-*.cr
+*.o
+*.obj
+*.hi
+
+# Dependencies
+.stack-work/
+dist/
+cabal-dist/
+*.chi
+*.chs.h
+*.dyn_o
+*.dyn_hi
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Editors
+.vscode/
+.idea/
+
+# System files
+.DS_Store
+Thumbs.db
 ```
