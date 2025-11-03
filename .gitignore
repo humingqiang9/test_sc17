@@ -1,31 +1,4 @@
 ```
-# Crystal build artifacts
-*.so
-*.a
-*.o
-*.out
-
-# Crystal cache and temp files
-.crystal_cache/
-.cr/
-tmp/
-.DS_Store
-
-# Environment files
-.env
-.env.local
-*.env.*
-
-# Logs
-*.log
-
-# Editors
-.vscode/
-.idea/
-*.swp
-*.swo
-
-# Dependencies (if any Crystal dependencies exist)
-lib/
-deps/
+# Configuration files
+*.ini
 ```
