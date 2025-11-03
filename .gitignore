@@ -1,1 +1,31 @@
-Nothing to output - the change list contains only a source code file (.groovy) which should not be ignored.
+```
+# Database files
+*.db
+
+# Python
+*.pyc
+__pycache__/
+*.pyo
+*.pyd
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Logs
+*.log
+
+# Temporary files
+*.tmp
+*.swp
+*.swo
+
+# Editors
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+```
