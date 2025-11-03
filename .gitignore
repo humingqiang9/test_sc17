@@ -1,41 +1,29 @@
 ```
-# Configuration and test files
-*.yml
-*.yaml
-
-# Environment files
-.env
-.env.local
-*.env.*
-
-# Logs
-*.log
-
-# Temporary files
-*.tmp
-*.temp
-
-# Editor/IDE files
-.vscode/
-.idea/
-*.swp
-*.swo
+# Compiled and build artifacts
+*.o
+*.obj
+*.class
+*.pyc
+__pycache__/
 
 # Dependencies
 node_modules/
 venv/
 .venv/
-__pycache__/
-*.egg-info/
-dist/
-build/
-target/
-.gradle/
-.cargo/
-zig-cache/
-julia-*/
+.env
+.env.local
+*.env.*
 
-# OS files
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Editors
+.vscode/
+.idea/
+
+# System files
 .DS_Store
 Thumbs.db
 
@@ -43,14 +31,6 @@ Thumbs.db
 coverage/
 htmlcov/
 .coverage
-
-# Python
-*.pyc
-*.pyo
-*.pyd
-.Python
-*.so
-*.egg
 
 # Compressed files
 *.zip
