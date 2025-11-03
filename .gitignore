@@ -1,4 +1,23 @@
 ```
-zig-out/
-*.zig.*
+# TypeScript/JavaScript build artifacts
+*.js.map
+*.tsbuildinfo
+dist/
+build/
+lib/
+# Dependencies
+node_modules/
+# Environment
+.env
+.env.local
+.env.*
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+# Logs
+*.log
+# Temp files
+*.tmp
 ```
