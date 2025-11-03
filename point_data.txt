@@ -1,0 +1,2 @@
+Point coordinates: x = 3.000000, y = 4.000000
+Distance from origin: 5.000000
