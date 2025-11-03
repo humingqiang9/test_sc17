@@ -1,42 +1,370 @@
 ```
-# Temporary files
+# Compiled and build artifacts
+*.pyc
+__pycache__/
+*.o
+*.obj
+dist/
+build/
+target/
+*.class
+*.exe
+*.dll
+*.so
+*.a
+*.out
+
+# Dependencies
+.venv/
+venv/
+node_modules/
+.julia/
+zig*/
+.jest/
+.nyc_output/
+coverage/
+htmlcov/
+.coverage
+
+# Logs and temp files
+*.log
 *.tmp
 *.swp
 *.swo
+*.bak
+*.cache
 
-# Environment files
+# Environment
 .env
 .env.local
-*.env.*
+.env.*
 
-# Logs
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+
+# Compressed files
+*.zip
+*.gz
+*.tar
+*.tgz
+*.bz2
+*.xz
+*.7z
+*.rar
+*.zst
+*.lz4
+*.lzh
+*.cab
+*.arj
+*.rpm
+*.deb
+*.Z
+*.lz
+*.lzo
+*.tar.gz
+*.tar.bz2
+*.tar.xz
+*.tar.zst
+
+# Python specific
+*.pyc
+__pycache__/
+.pytest_cache/
+.mypy_cache/
+*.pyo
+*.pyd
+
+# Node.js specific
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Java specific
+*.class
+*.jar
+*.war
+*.ear
+target/
+.gradle/
+build/
+
+# C/C++ specific
+*.o
+*.obj
+*.a
+*.so
+*.dll
+*.exe
+*.out
+*.dSYM/
+*.dylib
+
+# Go specific
+*.exe
+*.test
+*.prof
+go.sum
+go.mod.bak
+
+# Ruby specific
+*.gem
+*.rbc
+.bundle/
+.coverage/
+.rake_opts
+
+# Rust specific
+target/
+Cargo.lock
+
+# .NET specific
+bin/
+obj/
+*.userprefs
+*.userosscache
+*.sln.docstates
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+Icon?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Linux
+*~
+*.local
+*.swp
+*.swo
+
+# Windows
+Thumbs.db
+ehthumbs.db
+*.tmp
+*.temp
 *.log
 
 # Backup files
 *~
-.#*
 *.bak
 *.backup
+*.old
+*.orig
+*.rej
+
+# IDE specific
+.vs/
+.vscode/
+.idea/
+*.swp
+*.swo
+*.user
+*.userprefs
+*.userosscache
+*.sln.docstates
+
+# Test and coverage
+coverage/
+htmlcov/
+*.coverage
+.coverage
+.pytest_cache/
+.nyc_output/
+
+# Distribution / packaging
+.Python
+*.pyc
+*$py.class
+*$pyc
+**/__pycache__/
+**/*.py[co]
+**/$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# PyInstaller
+*.manifest
+*.spec
+
+# Sphinx documentation
+docs/_build/
+
+# PyBuilder
+.pybuilder/
+target/
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# IPython
+profile_default/
+ipython_config.py
+
+# pyenv
+.python-version
+
+# pipenv
+Pipfile.lock
+
+# PEP 582
+__pypackages__/
+
+# Celery
+celerybeat-schedule
+celerybeat.pid
+
+# Sage
+*.sage.py
+
+# Environments
+.env
+.venv
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+# Spyder project settings
+.spyderproject
+.spyproject
+
+# Rope project settings
+.ropeproject
+
+# mkdocs documentation
+/site
+
+# mypy
+.mypy_cache/
+.dmypy.json
+dmypy.json
+
+# Pyre
+.pyre/
+
+# Django
+*.log
+local_settings.py
+db.sqlite3
+db.sqlite3-journal
+
+# Flask
+instance/
+.webassets-cache
+
+# Scrapy
+.scrapy
+
+# Sphinx
+docs/_build/
+
+# PyBuilder
+target/
+
+# Jupyter
+.ipynb_checkpoints
+
+# IPython
+profile_default/
+ipython_config.py
+
+# pyenv
+.python-version
+
+# pipenv
+Pipfile.lock
+
+# PEP 582
+__pypackages__/
+
+# Celery
+celerybeat-schedule
+celerybeat.pid
+
+# Sage
+*.sage.py
+
+# Environments
+.env
+.venv
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+# Spyder project settings
+.spyderproject
+.spyproject
+
+# Rope project settings
+.ropeproject
+
+# mkdocs documentation
+/site
+
+# mypy
+.mypy_cache/
+.dmypy.json
+dmypy.json
+
+# Pyre
+.pyre/
+
+# Coverage
+.coverage*
+coverage.xml
+htmlcov/
+.tox/
+.nox/
+.cover/
+
+# Virtual environments
+venv/
+env/
+ENV/
+.venv/
+env.bak/
+.ENV/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
 
 # OS generated files
 .DS_Store
-Thumbs.db
-ehthumbs.db
-Icon?
-.directory
+.DS_Store?
+._*
+.Spotlight-V100
 .Trashes
-
-# Vim
-*.un~
-Session.vim
-
-# Emacs
-*~
-\#*\#
-/.emacs.desktop
-/.emacs.desktop.lock
+ehthumbs.db
+Thumbs.db
 ```
-
-Wait, let me reconsider. The only file added is `Makefile_c10RR4`, which appears to be a Makefile (a configuration/build file). This is source code/config that should not be ignored.
-
-Output: (empty)
