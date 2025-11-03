@@ -1,5 +1,40 @@
 ```
 # Temporary files
-*.mk
-tmp.*
+*.tmp
+*.temp
+
+# Environment files
+.env
+.env.local
+*.env.*
+
+# Editor/IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Logs
+*.log
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Cache directories
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Build/dist directories
+dist/
+build/
+target/
+*.out
+
+# Dependency directories
+node_modules/
+venv/
+.venv/
 ```
