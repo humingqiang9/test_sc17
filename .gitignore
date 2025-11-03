@@ -1,58 +1,48 @@
 ```
 # Compiled and build artifacts
+*.class
 *.o
 *.obj
-*.class
-*.pyc
-__pycache__/
+*.out
+*.exe
+*.dll
+*.so
+*.a
 
 # Dependencies
-node_modules/
-venv/
-.venv/
-.env
-.env.local
-*.env.*
+target/
+lib_managed/
+project/target/
+**/project/project/target/
+**/project/build/target/
+**/project/target-*
 
-# Logs and temp files
-*.log
-*.tmp
-*.swp
+# Caches
+.scala_dependencies
+.scaladoc
+.scalac_history
 
-# Editors
+# Editor/IDE files
 .vscode/
 .idea/
+*.swp
+*.swo
+*.tmp
 
 # System files
 .DS_Store
 Thumbs.db
+
+# Logs
+*.log
 
 # Coverage
 coverage/
 htmlcov/
 .coverage
 
-# Compressed files
-*.zip
-*.gz
-*.tar
-*.tgz
-*.bz2
-*.xz
-*.7z
-*.rar
-*.zst
-*.lz4
-*.lzh
-*.cab
-*.arj
-*.rpm
-*.deb
-*.Z
-*.lz
-*.lzo
-*.tar.gz
-*.tar.bz2
-*.tar.xz
-*.tar.zst
+# Environment
+.env
+.env.local
+*.env.*
 ```
