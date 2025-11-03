@@ -1,1 +1,1 @@
-Nothing should be ignored based on the provided changes. The only added file is `std_dev_function.R`, which is a source code file and should not be ignored.
+Nothing to output - the added files are PHP source files (.php) which should not be ignored according to the rules.
