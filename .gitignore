@@ -1,9 +1,1 @@
-```bash
-# Temporary and backup scripts
-*.sh~
-
-# Backup files
-*~
-.bak
-.backup
-```
+Nothing to ignore - the added file 'fatorial.pl' is a source code file (.pl extension indicates Perl) and no build artifacts, dependencies, or temporary files are present in the changes.
