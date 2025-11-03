@@ -1,0 +1,28 @@
+syntax = "proto3";
+
+package status;
+
+// 定义状态码枚举
+enum StatusCode {
+  // 通用状态码
+  UNKNOWN = 0;                    // 未知状态
+  SUCCESS = 200;                  // 成功
+  BAD_REQUEST = 400;              // 请求错误
+  UNAUTHORIZED = 401;             // 未授权
+  FORBIDDEN = 403;                // 禁止访问
+  NOT_FOUND = 404;                // 资源未找到
+  INTERNAL_ERROR = 500;           // 内部服务器错误
+  BAD_GATEWAY = 502;              // 网关错误
+  SERVICE_UNAVAILABLE = 503;      // 服务不可用
+  GATEWAY_TIMEOUT = 504;          // 网关超时
+
+  // 业务特定状态码
+  USER_NOT_FOUND = 600;           // 用户未找到
+  INVALID_CREDENTIALS = 601;      // 凭据无效
+  ACCOUNT_LOCKED = 602;           // 账户锁定
+  INSUFFICIENT_PERMISSIONS = 603; // 权限不足
+  VALIDATION_ERROR = 604;         // 验证错误
+  DUPLICATE_ENTRY = 605;          // 重复条目
+  EXPIRED_TOKEN = 606;            // 令牌过期
+  RATE_LIMIT_EXCEEDED = 607;      // 超出速率限制
+}
