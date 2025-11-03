@@ -1,4 +1,19 @@
 ```
-# Docker compose files
-docker-compose-*.yml
+# Compiled and build artifacts
+*.beam
+*.app
+*.app.src
+ebin/
+_build/
+# Dependencies
+deps/
+_rebar/
+# Logs and temp files
+*.log
+erl_crash.dump
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
 ```
