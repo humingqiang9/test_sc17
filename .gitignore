@@ -1,1 +1,28 @@
-Nothing should be ignored - the added files are all Python source files (.py) which are source code and should be tracked in version control.
+```
+# Zig compiler installations
+zig-*/
+
+# Compressed archives
+*.tar.xz
+*.tar.gz
+*.zip
+
+# Build artifacts and temporary files
+*.tmp
+*.log
+
+# Editor/IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Environment files
+.env
+.env.local
+*.env.*
+```
