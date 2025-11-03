@@ -1,4 +1,42 @@
 ```
-# Compiled and build artifacts
-*.fs
+# Environment and config files
+.env
+.env.local
+*.env.*
+
+# User data files
+user_data_*.json
+
+# Python artifacts
+*.pyc
+__pycache__/
+*.pyo
+*.pyd
+
+# Rust artifacts
+target/
+Cargo.lock
+*.so
+*.dylib
+*.dll
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Coverage
+coverage/
+htmlcov/
+.coverage
+
+# OS
+.DS_Store
+Thumbs.db
 ```
