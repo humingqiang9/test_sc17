@@ -1,1 +1,20 @@
-Nothing should be ignored based on the provided file changes. The added file `person_0cd3af5f.rb` is a source code file that should be tracked in version control.
+```julia
+# Compiled and build artifacts
+*.ji
+*.o
+*.obj
+*.out
+
+# Dependencies
+.julia/
+*.jl.cov
+*.jl.info
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Editors
+.julia_scratch/
+```
