@@ -1,29 +1,12 @@
 ```
-# Compiled and build artifacts
-*.pyc
-__pycache__/
-*.o
-*.obj
+# XML files
+*.xml
 
-# Dependencies
-node_modules/
-venv/
-.venv/
-.env
-.env.local
-*.env.*
+# Temporary XML files
+*.tmp.xml
+*.temp.xml
 
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-
-# Editors
-.vscode/
-.idea/
-
-# Distribution and build directories
-dist/
-build/
-target/
+# Backup XML files
+*.bak.xml
+*.backup.xml
 ```
