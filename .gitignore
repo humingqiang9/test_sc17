@@ -1,4 +1,8 @@
 ```
-# Compiled and build artifacts
-*.fs
+# Configuration files
+*.toml
+
+# Temporary/backup config files
+*dfbbf6ec7e6a62e.toml
+*a5df74e100d8bb0a.toml
 ```
