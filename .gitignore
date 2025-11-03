@@ -1,28 +1,55 @@
 ```
 # Compiled and build artifacts
-*.plc
-*.plx
-*.o
-*.obj
-*.out
-
-# Dependencies
-cpan/
-lib/
-blib/
-pm_to_blib
+*.pyc
+__pycache__/
 
 # Logs and temp files
 *.log
 *.tmp
 *.swp
 
-# Editors
-.vscode/
-.idea/
-
 # Environment
 .env
 .env.local
 *.env.*
+
+# Editors
+.vscode/
+.idea/
+
+# Coverage
+coverage/
+htmlcov/
+.coverage
+
+# Python specific
+*.pyc
+__pycache__/
+*.pyo
+*.pyd
+.Python
+*.so
+
+# Distribution / packaging
+.Python
+*.egg
+*.egg-info/
+.svn/
+.wafpickle-*
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg-build/
+MANIFEST
 ```
