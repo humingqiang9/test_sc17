@@ -1,3 +1,19 @@
 ```
-*.txt
+# Temporary files and build artifacts
+*.tmp
+*.log
+
+# Environment files
+.env
+.env.local
+*.env.*
+
+# Editor/IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Generated config files
+configmap-*.yaml
 ```
