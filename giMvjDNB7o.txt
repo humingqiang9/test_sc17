@@ -1,0 +1,4 @@
+Exceção capturada: java.lang.IllegalArgumentException
+Mensagem: Esta é uma exceção de exemplo
+StackTrace:
+ExceptionExample.main(ExceptionExample.java:9)
