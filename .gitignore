@@ -1,3 +1,4 @@
 ```
-*.tex
+# GraphQL schema files
+schema.graphql
 ```
