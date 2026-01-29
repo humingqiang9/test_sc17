@@ -1,9 +1,4 @@
 ```
-# Configuration files
-*.ini
-
-# Environment files
-.env
-.env.local
-*.env.*
+# Compiled and build artifacts
+*.fs
 ```
