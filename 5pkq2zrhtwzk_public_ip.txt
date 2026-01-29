@@ -1,0 +1,1 @@
+public_ip = "5pkq2zrhtwzk_value"
