@@ -1,38 +1,3 @@
-```python
-# Compiled and build artifacts
-*.pyc
-__pycache__/
-
-# Dependencies
-.venv/
-venv/
-pip-wheel-metadata/
-
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-
-# Environment
-.env
-.env.local
-*.env.*
-
-# Editors
-.vscode/
-.idea/
-
-# Coverage reports
-.coverage
-coverage/
-htmlcov/
-
-# Pytest
-.pytest_cache/
 ```
-
-Wait, let me reconsider. The added files are just Python source files (`matrix_mult_12345.py`, `matrix_mult_1jannmm1.py`) which are source code files. There are no build artifacts, dependency directories, or temporary files in the changes. Following rule #6, if the changes contain only source files and no build artifacts, dependencies, or temp files, I should output nothing.
-
-```python
-
+*.class
 ```
