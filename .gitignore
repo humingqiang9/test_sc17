@@ -1,5 +1,46 @@
-```
-# Temporary files
-*.mk
-tmp.*
-```
+# Compiled and binary files
+*.plc
+*.plx
+*.pmc
+
+# Dependencies
+lib/
+blib/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Coverage and testing
+.coverage
+coverage/
+htmlcov/
+
+# Build and distribution
+build/
+dist/
+*.tar.gz
+*.zip
+
+# System files
+.DS_Store
+Thumbs.db
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Original rules preserved
+*.log
