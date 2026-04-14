@@ -1,1 +1,4 @@
-Nothing should be ignored based on the provided file changes. The added file `double_bcbd416d.erl` is a source code file (.erl extension) which should not be ignored, and there are no build artifacts, dependencies, or temporary files in the changes list.
+```
+# Build system files
+Makefile_*
+```
